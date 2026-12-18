@@ -1,0 +1,8 @@
+TRANG THAI QUA SONG NHA TRUYEN GIAO VA QUY
+
+CHUYEN    TRAI(TG)    TRAI(QUY)   PHAI(TG)    PHAI(QUY)   THUYEN
+        -------------------------------------------------------------------------
+0         1           1           0           0           Bo Trai        
+1         0           0           1           1           Bo Phai        
+
+Tong so chuyen it nhat: 1
